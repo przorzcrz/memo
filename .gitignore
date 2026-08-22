@@ -1,0 +1,16 @@
+# 機密文書・秘密鍵などはコミット対象から除外する
+NDA_*
+*NDA*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*_rsa
+secrets.*
+*.secret
